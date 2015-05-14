@@ -1,0 +1,41 @@
+The heart of any game. The game loop provides two functions `update()` and `render()`. Use `update()` for all your game logic and `render()` to draw the game.
+
+When you are ready, call `start()` to start the game loop. 
+
+```js
+var sprite = {
+  x: 100,
+  y: 100,
+  dx: 10,
+  width: 10,
+  height: 10,
+  color: red,
+};
+
+var loop = kontra.gameLoop({
+  // update the game
+  update: function(dt) {
+    sprite.x += sprite.dx;
+  },
+  // draw the game
+  render: function() {
+    kontra.context.fillStyle = sprite.color;
+    kontra.context.fillRect(sprite.x, sprite.y, sprite.width, sprite.height);
+  }
+});
+
+// start the game loop
+loop.start();
+```
+
+## Pausing the Game
+
+If you need to stop or pause the game, just call `stop()`. Use `start()` to start it back up.
+
+```js
+// pause the game
+loop.stop();
+
+// unpause the game
+loop.start();
+```
