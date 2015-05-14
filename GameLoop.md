@@ -1,4 +1,4 @@
-The heart of any game. The `kontra.gameLoop` provides two functions, `update()` and `render()`. Use `update()` for all your game logic and `render()` to draw the game.
+The heart of any game. The `kontra.gameLoop` provides two functions, `update(dt)` and `render()`. Use `update(dt)` for all your game logic and `render()` to draw the game.
 
 When you are ready, call `start()` to start the game loop. 
 
@@ -9,7 +9,7 @@ var sprite = {
   dx: 10,
   width: 10,
   height: 10,
-  color: red,
+  color: 'red'
 };
 
 var loop = kontra.gameLoop({
