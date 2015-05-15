@@ -63,7 +63,7 @@ var sprite = kontra.sprite({
 Use `playAnimation(name)` to play a specific animation.
 
 ```js
-sprite.playAnimation(walk);
+sprite.playAnimation('walk');
 ```
 
 ## timeToLive and isAlive
