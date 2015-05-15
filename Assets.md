@@ -1,4 +1,6 @@
-You can also load an asset or a group of assets by calling `kontra.loadAssets`. It returns a [Promise](https://www.promisejs.org/) which you can use to add a callback function when all assets have loaded, as well as an error function and progress function.
+*Assets come from [kontra-asset-loader](https://github.com/straker/kontra-asset-loader)*
+
+You can load an asset or a group of assets by calling `kontra.loadAssets`. It returns a [Promise](https://www.promisejs.org/) which you can use to add a callback function when all assets have loaded, as well as an error function and progress function.
 
 ```js
 kontra.loadAssets("path/to/image.png", "path/to/audio.mp3", "path/to/data.json").then(
