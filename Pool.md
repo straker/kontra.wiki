@@ -28,7 +28,7 @@ var pool = kontra.pool({
 });
 ```
 
-The pool will start will just one object, but will grow as more objects are requested until it reaches `maxSize`. If you want the pool to start filled, use `fill: true`.
+The pool will start with just one object, but will grow as more objects are requested until it reaches `maxSize`. If you want the pool to start filled, use `fill: true`.
 
 Use `update(dt)` to update all objects in the pool and `render()` to draw all objects in the pool.
 
