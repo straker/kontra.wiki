@@ -19,12 +19,12 @@ var sprite = kontra.sprite({
   width: 10,
   height: 30
 });
-
 var loop = kontra.gameLoop({
   update: function() {
     sprite.update();
   },
   render: function() {
+    kontra.context.clearRect(0 , 0, kontra.canvas.width, kontra.canvas.height);
     sprite.render();
   }
 });
