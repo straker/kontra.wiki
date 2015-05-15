@@ -1,1 +1,1 @@
-Welcome to the kontra wiki!
+Use the wiki to find out more information about how to use Kontra.js.
