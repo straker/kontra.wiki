@@ -29,7 +29,7 @@ function update() {
 
 ## Getting objects from the quadtree
 
-Use `get(object)` to get a list of objects that are in the same node as the object. **Note** if the passed object is also part of the quadtree, it will return the passed object in the results.
+Use `get(object)` to get a list of objects that are in the same node as the object. **Note:** if the passed object is also part of the quadtree, it will return the passed object in the results.
 
 ```js
 quadtree.get(player);  //=> [player, enemy, enemy];
