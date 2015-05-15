@@ -1,0 +1,29 @@
+Don't need everything Kontra.js provides? Just use `gulp build` to create a custom build of just what you need for your game. Make sure you `npm install` first.
+
+```bash
+npm install
+
+gulp build
+
+=================================
+    Custom Build of Kontra.js
+=================================
+
+Use --files to select which modules to build:
+(modules shown in parentheses are a dependency of the module)
+
+       assets  -  Load images, audio, and data assets
+  assetBundle  -  List of assets to be loaded later (assets)
+assetManifest  -  Defines all assets and bundles (assetBundle)
+     gameLoop  -  Update and render the game
+     keyboard  -  Keyboard input handler
+         pool  -  Object pool for object reuse
+     quadtree  -  2D spatial partition for storing objects by their positions
+       sprite  -  Object for drawing rectangles, images, or sprite sheet animations
+  spriteSheet  -  Sprite sheets and sprite animations
+        store  -  Local Storage interface for ease of use
+
+Example: --files gameLoop,keyboard,sprite,pool
+
+gulp build --files gameLoop,keyboard,sprite,pool  //=> kontra.build.js and kontra.build.min.js
+```
