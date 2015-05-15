@@ -25,6 +25,6 @@ assetManifest  -  Defines all assets and bundles (assetBundle)
 
 Example: --files gameLoop,keyboard,sprite,pool
 
-gulp build --files gameLoop,keyboard,sprite,pool 
 # builds kontra.build.js and kontra.build.min.js
+gulp build --files gameLoop,keyboard,sprite,pool 
 ```
