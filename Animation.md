@@ -1,0 +1,38 @@
+`kontra.animation` is an object for drawing sprite sheet animations.
+
+When you create an animation, you must pass it an object that defines the image to use for the animation as well as the frame width and height of each frame. You must also pass it a list of frames for the animation and frame speed, or how many frames to wait before transitioning the animation to the next frame.
+
+```js
+var spriteSheet = {
+  image: spriteSheetImage,
+  frame: {
+    width: 125,
+    height: 125
+  }
+}
+
+var animation = kontra.animation({
+  spriteSheet: spriteSheet,
+  frames: [1,2,3,6],
+  frameSpeed: 3
+});
+```
+
+Use `update(dt)` to update the animation each frame and `render({x,y})` to draw the animation at {x,y}.
+
+```js
+animation.update(dt);
+
+animation.render({
+  x: 100,
+  y: 100
+});
+```
+
+You can also pause, stop, and play the animation.
+
+```js
+animation.pause();  // won't update, but will still render
+animation.stop();   // won't update or render
+animation.play();   // resumes updating and rendering
+```
