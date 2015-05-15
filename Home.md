@@ -15,7 +15,7 @@ var sprite = kontra.sprite({
   x: 100,
   y: 100,
   dx: 2,
-  color: red,
+  color: 'red',
   width: 10,
   height: 30
 });
