@@ -1,6 +1,6 @@
 Don't need everything Kontra.js provides? Just use `gulp build` to create a custom build of just what you need for your game. Make sure you `npm install` first.
 
-```bash
+```
 npm install
 
 gulp build
