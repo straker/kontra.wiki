@@ -19,6 +19,8 @@ var loop = kontra.gameLoop({
   },
   // draw the game
   render: function() {
+    kontra.context.clearRect(0 , 0, kontra.canvas.width, kontra.canvas.height);
+
     kontra.context.fillStyle = sprite.color;
     kontra.context.fillRect(sprite.x, sprite.y, sprite.width, sprite.height);
   }
