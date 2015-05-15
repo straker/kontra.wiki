@@ -87,7 +87,7 @@ sprite.isAlive();  //=> false
 
 ## Advanced update and render
 
-You can also pass `update()` and `render()` functions to the sprite to override the default behavior. 
+You can also pass `update(dt)` and `render()` functions to the sprite to override the default behavior. 
 
 If you still want to move the spite normally inside the update call, use `this.advance(dt)`. If you still want to draw the sprite normally inside the render call, use `this.draw()`.
 
