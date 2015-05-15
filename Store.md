@@ -1,0 +1,1 @@
+`kontra.store` is a simple wrapper interface for Local Storage.
