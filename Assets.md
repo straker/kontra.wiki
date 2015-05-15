@@ -48,9 +48,9 @@ kontra.images["images/car.png"];
 You can offset the use of folders by setting `kontra.assetPaths.images`, `kontra.assetPaths.audios`, or `kontra.assetPaths.data`. The asset path will be appended to each asset request URL, so you can load the asset without needing to specify the folder. Accessing the asset by its URL will still use the folder however.
 
 ```js
-kontra.assetPaths.images = "images/";  //-> always end the path with a /
-kontra.loadAssets("car.png");  //-> file located at images/car.png
+kontra.assetPaths.images = "images/";  //=> always end the path with a /
+kontra.loadAssets("car.png");  //=> file located at images/car.png
 
-kontra.images["car"];  //-> can now access by just its name
-kontra.images["images/car.png"];  //-> the URL will still use the folder though
+kontra.images["car"];  //=> can now access by just its name
+kontra.images["images/car.png"];  //=> the URL will still use the folder though
 ```
