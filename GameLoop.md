@@ -1,4 +1,4 @@
-The heart of any game. The `kontra.gameLoop` provides two functions, `update(dt)` and `render()`. Use `update(dt)` for all your game logic and `render()` to draw the game.
+The heart of any game. `kontra.gameLoop` provides two functions, `update(dt)` and `render()`. Use `update(dt)` for all your game logic and `render()` to draw the game.
 
 When you are ready, call `start()` to start the game loop. 
 
