@@ -1,6 +1,6 @@
 `kontra.store` is a simple interface to Local Storage based on [store.js](https://github.com/marcuswestin/store.js).
 
-It provides four functions: `set(key, value)`, `get(key)`, `remove(key)`, and `clear()` for setting, retrieving, removing values from Local Storage and for clearing it completely.
+It provides four functions: `set(key, value)`, `get(key)`, `remove(key)`, and `clear()` for setting, retrieving, and removing values from Local Storage and for clearing it completely.
 
 ```js
 kontra.store.set('highScore', 0);
