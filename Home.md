@@ -16,8 +16,8 @@ var sprite = kontra.sprite({
   y: 100,
   dx: 2,
   color: 'red',
-  width: 10,
-  height: 30
+  width: 20,
+  height: 40
 });
 var loop = kontra.gameLoop({
   update: function() {
