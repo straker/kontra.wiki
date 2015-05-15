@@ -10,7 +10,7 @@ var vector = kontra.vector({
 
 vector.add({
   x: 2,
-  y: y
+  y: 2
 });
 
 console.log(vector); //=> {x: 102, y: 102}
@@ -19,7 +19,7 @@ vector.clamp(0, 0, 100, 100);
 
 vector.add({
   x: 2,
-  y: y
+  y: 2
 });
 
 console.log(vector); //=> {x: 100, y: 100}
