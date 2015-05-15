@@ -50,4 +50,4 @@ Once the animations are created, you can use `sheet.animations[name]` to get the
 var walk = sheet.animations.walk;
 ```
 
-This will return a [[kontra.animation||Animation]] object.
+This will return a [[kontra.animation|Animation]] object.
