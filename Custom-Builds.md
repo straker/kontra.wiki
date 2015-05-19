@@ -14,12 +14,12 @@ Use --files to select which modules to build:
 
        assets  -  Load images, audio, and data assets
   assetBundle  -  List of assets to be loaded later (assets)
-assetManifest  -  Defines all assets and bundles (assetBundle)
+assetManifest  -  File that defines all assets and bundles (assetBundle)
      gameLoop  -  Update and render the game
      keyboard  -  Keyboard input handler
          pool  -  Object pool for object reuse
      quadtree  -  2D spatial partition for storing objects by their positions
-       sprite  -  Object for drawing rectangles, images, or sprite sheet animations
+       sprite  -  Object for drawing rectangles, images, and sprite sheet animations
   spriteSheet  -  Sprite sheets and sprite animations
         store  -  Local Storage interface for ease of use
 
