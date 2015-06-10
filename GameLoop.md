@@ -41,3 +41,15 @@ loop.stop();
 // unpause the game
 loop.start();
 ```
+
+## Changing the game speed
+
+You can pass `fps` to the game loop to set a different game speed (useful for debugging animations).
+
+```js
+var loop = kontra.gameLoop({
+  update: function() {},
+  render: function() {},
+  fps: 30
+});
+```
