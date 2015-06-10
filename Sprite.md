@@ -17,6 +17,8 @@ var sprite = kontra.sprite({
   // acceleration
   ddx: 0,
   ddy: 0,
+  // render the sprite on a different context that is not kontra.context
+  context: document.querySelector('altCanvas').getContext('2d');
   // basic rect sprite properties
   color: red,
   width: 10,
