@@ -23,7 +23,9 @@ animation.update(dt);
 
 animation.render({
   x: 100,
-  y: 100
+  y: 100,
+  // render the animation on a different context that is not kontra.context
+  context: document.querySelector('.altCanvas').getContext('2d');
 });
 ```
 
