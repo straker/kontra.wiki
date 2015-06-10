@@ -2,7 +2,10 @@
 
 When you create an animation, you must pass it an object that defines the image to use for the animation as well as the width and height of each frame. You must also pass it a list of frames for the animation and frame speed, or how many frames to wait before transitioning the animation to the next frame.
 
+See [[sprite sheets|SpriteSheet]] for more information on creating sprite sheets.
+
 ```js
+// can also use kontra.spriteSheet()
 var spriteSheet = {
   image: spriteSheetImage,
   frame: {
