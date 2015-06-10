@@ -72,7 +72,7 @@ tileEngine.renderLayer('ground');
 
 ## Accessing tiles
 
-You can use `tileAtLayer(name, x, y)` to get the tile grid at the position (x,y) in the specified layer. The function will take into account the `sx` and `sy` clipping of the tile map.
+You can use `tileAtLayer(name, x, y)` to get the tile grid at the position (x,y) in the specified layer. `x` and `y` are not relative to the tile map but are instead relative to the view screen. The function will take into account the `sx` and `sy` clipping of the tile map.
 
 ```js
 // ground data: [0,0,0,0,1,2,3,4,0,0,0,0]
@@ -86,7 +86,7 @@ tileEngine.tileAtLayer('ground', 30, 30);  //=> 2
 
 ## Tile collision
 
-You can use `layerCollidesWith(name, object)` to determine if an object collides with any tile in the specified layer. The object can either be a [[sprite|Sprite]] or an object that defines `x`, `y`, `width`, and `height` properties. Again, the function will take into account the `sx` and `sy` clipping of the tile map.
+You can use `layerCollidesWith(name, object)` to determine if an object collides with any tile in the specified layer. The object can either be a [[sprite|Sprite]] or an object that defines `x`, `y`, `width`, and `height` properties. Again, `x` and `y` are relative to the view screen and the function will take into account the `sx` and `sy` clipping of the tile map.
 
 ```js
 var object = {
