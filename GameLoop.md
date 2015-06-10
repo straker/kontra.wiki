@@ -50,6 +50,6 @@ You can pass `fps` to the game loop to set a different game speed (useful for de
 var loop = kontra.gameLoop({
   update: function() {},
   render: function() {},
-  fps: 30
+  fps: 30  // run the game at 30fps
 });
 ```
