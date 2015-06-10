@@ -9,7 +9,9 @@ var tileEngine = kontra.tileEngine({
   height: 50,
   // size of each tile
   tileWidth: 32,
-  tileHeight: 32
+  tileHeight: 32,
+  // render the sprite on a different context that is not kontra.context
+  context: document.querySelector('.altCanvas').getContext('2d');
 });
 ```
 
