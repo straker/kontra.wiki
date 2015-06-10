@@ -21,6 +21,7 @@ assetManifest  -  File that defines all assets and bundles (assetBundle)
      quadtree  -  2D spatial partition for storing objects by their positions
        sprite  -  Object for drawing rectangles, images, and sprite sheet animations
   spriteSheet  -  Sprite sheets and sprite animations
+   tileEngine  -  Tile engine for rendering tilesets
         store  -  Local Storage interface for ease of use
 
 Example: --files gameLoop,keyboard,sprite,pool
