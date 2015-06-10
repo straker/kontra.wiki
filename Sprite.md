@@ -120,7 +120,7 @@ var sprite = kontra.sprite({
     hello: 'goodbye'
   },
   update: {
-    console.log(this.hello);
+    console.log(this.hello);  //=> 'goodbye'
   }
 });
 ```
