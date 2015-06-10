@@ -4,7 +4,7 @@ Use the wiki to find out more information about how to use Kontra.js.
 
 First things first, you'll want to call `kontra.int(canvas)` which will set up `kontra.context`. You can pass it the ID of the main canvas, or even a canvas object. If you call it without parameters it will just use the first canvas it can find.
 
-All Kontra objects will reference `kontra.context` for rendering.
+All Kontra objects will reference `kontra.context` for rendering, but most can be overridden to reference a different context.
 
 After that, you can create a basic game loop using [[kontra.gameLoop|GameLoop]], set up some [[sprites|Sprite]], and in 20 lines of code have something up and running.
 
