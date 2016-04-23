@@ -1,6 +1,6 @@
 `kontra.animation` is an object for drawing sprite sheet animations.
 
-When you create an animation, you must pass it an object that defines the image to use for the animation as well as the width and height of each frame. You must also pass it a list of frames for the animation and frame speed, or how many frames to wait before transitioning the animation to the next frame.
+When you create an animation, you must pass it an object that defines the image to use for the animation as well as the width and height of each frame. You must also pass it a list of frames for the animation and frame rate (fps).
 
 *See [[sprite sheet|SpriteSheet]] for more information on creating sprite sheets.*
 
@@ -12,7 +12,7 @@ var spriteSheet = kontra.spriteSheet({
 var animation = kontra.animation({
   spriteSheet: spriteSheet,
   frames: [1,2,3,6],
-  frameSpeed: 3
+  frameRate: 10
 });
 ```
 
