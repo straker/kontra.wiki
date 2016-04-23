@@ -113,16 +113,14 @@ var sprite = kontra.sprite({
 
 ## Additional properties
 
-If you need additional properties attached to the sprite, use `properties`.
+If you need additional properties attached to the sprite, just add them to the passed object.
 
 ```js
 var sprite = kontra.sprite({
-  // additional sprite properties
-  properties: {
-    hello: 'goodbye'
-  },
   update: {
     console.log(this.hello);  //=> 'goodbye'
-  }
+  },
+  // additional sprite properties
+  foo: 'bar'
 });
 ```
