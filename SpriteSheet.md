@@ -13,7 +13,7 @@ var sheet = kontra.spriteSheet({
 
 To create animations from the spite sheet, use `createAnimations(animations)` or just pass an `animations` property on creation.
 
-Animations must be an object where the key is the name of the animation and the value is an object that defines the frames for the animation and frame speed, which is how many frames to wait before transitioning the animation to the next frame.
+Animations must be an object where the key is the name of the animation and the value is an object that defines the frames for the animation and frame rate (fps).
 
 ```js
 var sheet = kontra.spriteSheet({
@@ -26,19 +26,19 @@ var sheet = kontra.spriteSheet({
     },
     walk: {
       frames: '2..6',  // ascending consecutive frame animation (frames 2-6, inclusive)
-      frameSpeed: 4
+      frameRate: 20
     },
     moonWalk: {
       frames: '6..2',  // descending consecutive frame animation (frames 6-2, inclusive)
-      frameSpeed: 4
+      frameRate: 20
     },
     jump: {
       frames: [7, 12, 2],  // non-consecutive frame animation
-      frameSpeed: 3
+      frameRate: 10
     },
     attack: {
       frames: ['8..10', 13, '10..8'],  // you can also mix and match, in this case frames [8,9,10,13,10,9,8]
-      frameSpeed: 2
+      frameRate: 10
     }
   }
 });
