@@ -51,3 +51,21 @@ var walk = sheet.animations.walk;
 ```
 
 This will return a [[kontra.animation|Animation]] object.
+
+## Clone an animation
+
+If more than one sprite needs to use the same sprite sheet, use `sheet.animstion[name].clone()` to get a copy of the animation.
+
+```js
+var sprite1 = kontra.sprite({
+  animations: {
+    walk: sheet.animations.walk.clone()
+  }
+});
+
+var sprite2 = kontra.sprite({
+  animations: {
+    walk: sheet.animations.walk.clone()
+  }
+});
+```
