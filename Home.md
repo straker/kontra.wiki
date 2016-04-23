@@ -24,7 +24,6 @@ var loop = kontra.gameLoop({
     sprite.update();
   },
   render: function() {
-    kontra.context.clearRect(0 , 0, kontra.canvas.width, kontra.canvas.height);
     sprite.render();
   }
 });
