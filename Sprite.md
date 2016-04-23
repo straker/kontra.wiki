@@ -118,7 +118,7 @@ If you need additional properties attached to the sprite, just add them to the p
 ```js
 var sprite = kontra.sprite({
   update: {
-    console.log(this.hello);  //=> 'goodbye'
+    console.log(this.foo);  //=> 'bar'
   },
   // additional sprite properties
   foo: 'bar'
