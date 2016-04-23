@@ -23,7 +23,9 @@ var loop = kontra.gameLoop({
 
     kontra.context.fillStyle = sprite.color;
     kontra.context.fillRect(sprite.x, sprite.y, sprite.width, sprite.height);
-  }
+  },
+  // don't auto clear the canvas every frame
+  clearCanvas: false
 });
 
 // start the game loop
