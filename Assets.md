@@ -49,8 +49,8 @@ You can offset the use of folders by setting `kontra.assetPaths.images`, `kontra
 
 ```js
 kontra.assetPaths.images = "images/";  //=> always end the path with a /
-kontra.loadAssets("car.png");  //=> file located at images/car.png
+kontra.loadAssets("car.png");          //=> file located at images/car.png
 
-kontra.images["car"];  //=> can now access by just its name
-kontra.images["images/car.png"];  //=> the URL will still use the folder though
+kontra.images["car"];                  //=> can now access by just its name
+kontra.images["images/car.png"];       //=> the URL will still use the folder though
 ```
