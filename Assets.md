@@ -19,7 +19,7 @@ When loading audio assets, you can specify multiple formats and Kontra Asset Loa
 kontra.loadAssets(["audio/music.mp3", "audio/music.aac", "audio/music.ogg"]);
 ```
 
-Once loaded, assets can be accessed by their name or URL from kontra.images, kontra.audios, and kontra.data.
+Once loaded, assets can be accessed by their name or URL from `kontra.images` for image files, `kontra.audios` for audio files, and `kontra.data` for json files.
 
 ```js
 kontra.loadAssets("car.png", "music.mp3", "level.json");
