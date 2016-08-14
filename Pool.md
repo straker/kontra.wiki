@@ -1,6 +1,6 @@
 Use `kontra.pool` for memory efficient object reuse. You must pass the `create` parameter which is a function that will return the object to use in the pool. 
 
-Each pooled object must implement the functions `update(dt)`, `render()`, `set(properties)`, and `isAlive()`. `isAlive()` should return `true` when the object is currently in use.
+Each pooled object must implement the functions `update(dt)`, `render()`, `init(properties)`, and `isAlive()`. `isAlive()` should return `true` when the object is currently in use.
 
 ```js
 var pool = kontra.pool({
@@ -13,7 +13,7 @@ var pool = kontra.pool({
         kontra.context.fillStyle = this.color;
         kontra.context.fillRect(this.x, this.y, this.width, this.height);
       },
-      set: function(properties) {
+      init: function(properties) {
         for (var prop in properties) {
           this[prop] = properties[prop];
         }
@@ -34,7 +34,7 @@ Use `update(dt)` to update all objects in the pool and `render()` to draw all ob
 
 ## Using objects in the pool
 
-Use `get(properties)` to use an object from the pool, which will call the `object.set(properties)` function of the object. Use `object.set(properties)` to configure the object every time it's requested.
+Use `get(properties)` to use an object from the pool, which will call the `object.init(properties)` function of the object. Use `object.init(properties)` to configure the object every time it's requested.
 
 ```js
 pool.get({
