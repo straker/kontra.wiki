@@ -10,9 +10,9 @@ gulp build
 =================================
 
 Use --files to select which modules to build:
-(modules shown in parentheses are a dependency of the module)
+(modules shown in parentheses are a dependency of the module and will be automatically installed)
 
-       assets  -  Load images, audio, and data assets
+       assets  -  Load images, audio, and data assets (qLite)
   assetBundle  -  List of assets to be loaded later (assets)
 assetManifest  -  File that defines all assets and bundles (assetBundle)
      gameLoop  -  Update and render the game
@@ -23,6 +23,7 @@ assetManifest  -  File that defines all assets and bundles (assetBundle)
   spriteSheet  -  Sprite sheets and sprite animations
    tileEngine  -  Tile engine for rendering tilesets
         store  -  Local Storage interface for ease of use
+        qLite  -  Promise library
 
 Example: --files gameLoop,keyboard,sprite,pool
 
