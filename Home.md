@@ -1,4 +1,4 @@
-** The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources. **
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
 
 ## How to use
 
