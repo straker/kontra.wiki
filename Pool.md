@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 Use `kontra.pool` for memory efficient object reuse. You must pass the `create` parameter which is a function that will return the object to use in the pool. 
 
 Each pooled object must implement the functions `update(dt)`, `render()`, `init(properties)`, and `isAlive()`. `isAlive()` should return `true` when the object is currently in use.
