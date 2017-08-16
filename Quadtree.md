@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 `kontra.quadtree` is a 2d spatial partitioning data structure. Use it to quickly group objects by their position for faster collision checking.
 
 ```js
