@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 `kontra.vector` is a simple 2d vector object. It only has two properties: `x` and `y`.
 
 Use `set(x,y)` to set x and y, `add(vector, dt)` to add one vector to another, and `clamp(xMin, yMin, xMax, yMax)` to clamp the x and y values between two points.
