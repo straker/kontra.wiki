@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 `kontra.animation` is an object for drawing sprite sheet animations.
 
 When you create an animation, you must pass it an object that defines the image to use for the animation as well as the width and height of each frame. You must also pass it a list of frames for the animation and frame rate (fps).
