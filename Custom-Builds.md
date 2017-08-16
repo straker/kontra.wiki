@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 Don't need everything Kontra.js provides? Just use `gulp build` to create a custom build of just what you need for your game. Make sure you `npm install` first.
 
 ```
