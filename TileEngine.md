@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 `tileEngine` is used to draw tilesets maps.
 
 When you create a tile engine, you must pass it the `width` and `height` of the tile map (in tiles).
