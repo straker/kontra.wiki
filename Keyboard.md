@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 `kontra.keys` provides a simple interface to the keyboard. Use `pressed(keys)` to check if a key is being pressed or a combination of keys is being pressed.
 
 ```js
