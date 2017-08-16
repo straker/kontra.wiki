@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 The heart of any game. `kontra.gameLoop` requires two functions, `update(dt)` and `render()`. Use `update(dt)` for all your game logic and `render()` to draw the game.
 
 When you are ready, call `start()` to start the game loop. 
