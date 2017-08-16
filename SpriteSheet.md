@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 `kontra.spriteSheet` is used to animate a sequence of images from a single image. 
 
 When you create a sprite sheet, you must pass an image as well as `frameWidth` and `frameHeight`.
