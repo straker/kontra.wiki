@@ -1,4 +1,4 @@
-Use the wiki to find out more information about how to use Kontra.js.
+** The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources. **
 
 ## How to use
 
