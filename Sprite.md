@@ -1,3 +1,5 @@
+**The wiki has been deprecated. Please refer to the [online docs](https://straker.github.io/kontra/) for all Kontra resources.**
+
 `kontra.sprite` is a small but versatile way to update and draw your game objects. It can handle simple rectangles, images, and sprite sheet animations. It can be used for your main player object as well as tiny particles for a particle engine.
  
 A sprite has three [[vectors|Vector]]: a position (x,y), velocity (dx, dy), and acceleration (ddx, ddy), which all default to 0. 
